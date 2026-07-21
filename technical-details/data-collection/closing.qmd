@@ -1,0 +1,10 @@
+# Key Findings
+
+- Approximately 86% of New York Times article are pro-Israeli, while 14% are pro-Palestinian
+- Headlines wih high sentiment scores consistently demonstrated high bias scores, showing a strong correlation between emotional language and partisan coverage.
+
+# Societal Implications
+This study clearly highlights the effect of biases in news media. These sources use many different tactics to keep the audience engaged, as they play on the audience’s emotions using many triggering words. 
+
+# Call to Action
+The recommendation calls for delivering news in a consistent unbiased manner, where the audience can create their observations and opinions on their own without being influenced by the source itself.

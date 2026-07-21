@@ -1,0 +1,13 @@
+# Methods
+
+## Naive Bayes Model
+A machine learning model mainly used for classification. Assuming all features are independent it categorizes a given input based on the data at hand. It is popularly used for sentiment analysis
+
+## Sentiment Analysis 
+This is a technique in NLP (Natural Language Processing) used to determine the emotion (positive, negative, or neutral) of a given piece of text. 
+
+## Decision Tree Classifier
+This is a machine learning model that is used to classify data into different categories based on a series of questions/parameters. Think of this like 20 Questions. 
+
+## Random Forest Classifier
+This is a machine learning model that combines multiple Decision Trees to make predictions with improved accuracy.
