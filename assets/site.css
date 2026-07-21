@@ -1,0 +1,19 @@
+/* Keep report figures readable and centered */
+.quarto-figure img,
+p > img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #e6e6e6;
+  border-radius: 6px;
+}
+
+figcaption {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* Comfortable reading measure for the body text */
+main {
+  font-size: 1.02rem;
+  line-height: 1.7;
+}

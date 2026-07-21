@@ -4,6 +4,8 @@
 
 *Authors: Joshua Lin & Ihsan Alaeddin · DSAN 5000, Georgetown University*
 
+### 📄 [**Read the full report — live site**](https://jlinnnn.github.io/nyt-bias-analysis/)
+
 ---
 
 ## Overview
@@ -122,7 +124,8 @@ The full analysis was built as a Quarto website. The report above is the headlin
 
 | Path | Contents |
 |---|---|
-| [`report/report.qmd`](report/report.qmd) | Full written report (source of this README). |
+| [`index.qmd`](index.qmd) | Full written report — Quarto source for the [live site](https://jlinnnn.github.io/nyt-bias-analysis/). |
+| [`docs/`](docs/) | Rendered HTML site served via GitHub Pages. |
 | [`technical-details/data-collection/`](technical-details/data-collection/) | Pulling articles from the New York Times API. |
 | [`technical-details/data-cleaning/`](technical-details/data-cleaning/) | Cleaning and preparing the headline corpus. |
 | [`technical-details/eda/`](technical-details/eda/) | Exploratory data analysis. |

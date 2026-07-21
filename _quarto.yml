@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+
+website:
+  title: "Exploring Bias in the New York Times"
+  reader-mode: true
+  page-footer:
+    left: "Joshua Lin & Ihsan Alaeddin · DSAN 5000, Georgetown University"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-location: left
+    fig-cap-location: bottom
+    fig-align: center
+    css: assets/site.css
+
+bibliography: assets/references.bib
+csl: assets/nature.csl

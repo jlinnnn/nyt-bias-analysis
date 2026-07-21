@@ -1,7 +1,10 @@
-
-# Exploring Bias in the New York Times Article and its Effects on Society
-
-# Final Report
+---
+title: "Exploring Bias in the New York Times and Its Effects on Society"
+subtitle: "Media bias in coverage of the Palestine–Israel conflict — sentiment, polarity, bias detection & machine learning"
+author:
+  - "Joshua Lin"
+  - "Ihsan Alaeddin"
+---
 
 ## Introduction
 
@@ -33,11 +36,11 @@ Taking up all the facts on this issue, this paper **explores biases in the New Y
 
 ## Methodology Overview
 
-The data was collected using the New York Times API @nytAPI, specifically three keywords were used in the query (Palestine, Israel, and Gaza) to observe the differences in analysis between the headlines that contained these keywords. In order to explore biases, Dbias (python library) was utilized. Additionally, TextBlob (python library) was utilized to explore sentiments and polarity. Leveraged charts such as line charts and bar charts to show sentiment scores, bias probability, and the realtionship between Israeli and Palestinian casualities. Through the combination of using newsAPI @newsapiNewsAPIaiBest, Aljazeera News @aljazeeraBreakirengNews, and The Jerusalem Post @jpostJerusalemPost. Lastly used models such as Naive Bayes model, Random Forest Classifier, and Decision Tree Classifier for supervised learning while utiltized a K-means model for unsupervised training. 
+The data was collected using the New York Times API @nytAPI, specifically three keywords were used in the query (Palestine, Israel, and Gaza) to observe the differences in analysis between the headlines that contained these keywords. In order to explore biases, Dbias (python library) was utilized. Additionally, TextBlob (python library) was utilized to explore sentiments and polarity. Leveraged charts such as line charts and bar charts to show sentiment scores, bias probability, and the realtionship between Israeli and Palestinian casualities. Through the combination of using newsAPI @newsapiNewsAPIaiBest, Aljazeera News @aljazeeraBreakingNews, and The Jerusalem Post @jpostJerusalemPost. Lastly used models such as Naive Bayes model, Random Forest Classifier, and Decision Tree Classifier for supervised learning while utiltized a K-means model for unsupervised training. 
 
 ## Visualisations
 
-![Plot 1: Top 5 Highest Sentiment Score When Israel was Mentioned](../5000_Vis/plot_1.png)
+![Plot 1: Top 5 Highest Sentiment Score When Israel was Mentioned](5000_Vis/plot_1.png)
 
 The following plot shows the top 5 headers that had the highest sentiment score when Israel was mentioned. Some headers were cut in order for the plot to have a better visualisation. The first header that is seen is “Peace talks were nowhere in sight and, despite Yahya Sinwar’s death, the violence seemed only to increase, as Israel struck northern Gaza and Hezbollah fired dozens of projectiles.” The biases can be seen when the Times talks about what Israel is doing, with words such as “struck” in comparison to the militant group Hezzollah who “fired dozens of projectiles.” This bias is created to allude to the people’s emotions, where there would be no anger or strong feelings towards Israel, as struck can mean a lot of things, in contrast to the feelings towards Hezbollah, where there are more details to what they have done making the reader feel anger. 
 
@@ -46,7 +49,7 @@ The second highest is “'Pro-Palestinian protesters won council elections, and 
 The third highest, “'The United States is pushing Israel to reach a deal with the Lebanese militia by Thanksgiving, even as key details remain unresolved.” The Times conveys a fact about what is currently going on with Israel, however, it throws shade at the United States by undermining the deal it is trying to make with the Lebanese militia. This is done by including the last part of the header, explaining that this deal does not make sense as there are key details that are still unresolved. 
 
 
-![Plot 2: Top 5 Highest Sentiment Score When Palestine was Mentioned](../5000_Vis/plot_2.png)
+![Plot 2: Top 5 Highest Sentiment Score When Palestine was Mentioned](5000_Vis/plot_2.png)
 
 The first header relates to the article “Gillette in Palestine Hospital.” The reason why it is classified as biases here is not as easy to detect as when Israel is mentioned. This may be because the sentiment here is positive rather than negative as before, meaning the bias is positive as it is telling the audience about something positive. Unfortunately this article is not accessible, as it was written by Times in 1946, which could be the reason for a good bias in a topic concerning Palestine, as Israel has been established for a year then.
 
@@ -57,19 +60,19 @@ The third header is “UN Relief and Works Agency for Palestine Refugees on Apr 
 All and all, we can see a very noticeable distinction between the sentimental analysis of the headers and snippets of the Times articles when Israel and Palestine are mentioned. As when the sentiment score was high when Israel was mentioned, it was easier to detect biases than when the sentiment score was high when Palestine was mentioned. The last observation made is noticing that when the sentiment value and the biases were high when Palestine was mentioned, they were for headers that were around the Time Israel was still establishing itself as a country.
 
 
-![Plot 3: Top 10 Lowest Polarity Score When Israel was Mentioned.](../5000_Vis/plot_3.png)
+![Plot 3: Top 10 Lowest Polarity Score When Israel was Mentioned.](5000_Vis/plot_3.png)
 
 Polarity in this context relates to whether a sentiment value is positive or negative about a topic. From the plot above, we can see that when the author’s sentiment was in a negative tone when Israel was mentioned, it was only when talking about a ceasefire or peace, making it seem like peace was a horrible solution to the issue concerning Israel. For example, the header, “The Lebanese Army is tasked with ensuring that Hezbollah abides by the cease-fire. It has failed at that task before”, conveys a terrible impression to the audience about a ceasefire with Hezbollah, since the Lebanese army failed to make Hezbollah abide by the ceasefire, then why should Israel try again? Such ideas that the Times conveys to its readers insight very strong emotions that pushes the readers to not support a path towards peace. A classic tactic that some news sources may use to keep the audience engaged with their articles. 
 
-![Plot 4: Top 10 Highest Polarity Score When Israel was Mentioned.](../5000_Vis/plot_4.png)
+![Plot 4: Top 10 Highest Polarity Score When Israel was Mentioned.](5000_Vis/plot_4.png)
 
 From the plot above, it can be seen that when the author’s sentiment was in a positive tone when Israel was mentioned, it was when talking about Israel’s enemies, more specifically with how Israel deals with its enemies.  For example, the header, “Iran fired two of the largest barrages of ballistic missiles ever at Israel this year. Even the world’s best defenses don’t always stop them”, the times clearly pushes its audience to have strong emotions towards Iran, where it uses words such as largest, barrages, and ballistic to convey fear and shock towards their audience. The Times tries to undermine Iran’s attack by promoting Israel’s defenses, by using words such as “best”, conveying that Israel did good to defend itself against such a “intense” attack.
 
-![Plot 5: Top 10 Lowest Polarity Score When Palestine was Mentioned.](../5000_Vis/plot_5.png)
+![Plot 5: Top 10 Lowest Polarity Score When Palestine was Mentioned.](5000_Vis/plot_5.png)
 
 From plot 5 it can be that when the polarity is negative, then the author is criticizing Palestine. For example, the top header is “What does it say about a cause that won’t weed out its worst members or stamp out its worst ideas?” The Times criticizes the Palestinian government because of a few seeds, however, that makes sense for a sentiment when the polarity is negative, and is expected to be consistent when the Times discusses any topic. On the other hand, from the examples discussed before, it can be seen that is not the case.
 
-![Plot 6: Top 10 Highest Polarity Score When Palestine was Mentioned.](../5000_Vis/plot_6.png)
+![Plot 6: Top 10 Highest Polarity Score When Palestine was Mentioned.](5000_Vis/plot_6.png)
 
 
 From plot 6, when the polarity is positive, the most common topics are about peace, a ceasefire, and rebuilding. For example, the header “The long-hoped-for truce in Palestine, for which the United Nations has been working for more than two months, is now set to go into effect at 2 A. M. tomorrow.” When the polarity is positive the subject is positive and under a good atmosphere that does not push the audience into picking a side, but rather be happy about a catastrophic topic and give the audience hope.
@@ -78,17 +81,17 @@ From plot 6, when the polarity is positive, the most common topics are about pea
 These plots make up a lot of interesting observations. When the polarity is negative the author attacks the solution of a ceasefire rather than Israel, although when it comes to Palestine the author attacks their government. Moreover, when the polarity is positive the author promotes Israel’s progression towards the war, but when it comes to Palestine they talk about a ceasefire and peace. One can conclude that the Times is very hypocritical and inconsistent when it comes to discussing either side, but it was decided to further analyse this. 
 
 
-![Plot 7: Count Rate of Pro-Israeli vs Pro-Palestinian labels in New York Times Headers.](../5000_Vis/plot_7.png)
+![Plot 7: Count Rate of Pro-Israeli vs Pro-Palestinian labels in New York Times Headers.](5000_Vis/plot_7.png)
 
 About 86% of New York Times content about this issue leans toward Pro-Israeli, while 14% of the content leans toward Pro-Palestinian.
 
-![Plot 8: Top 10 Features in the clusters and their Sentiment](../5000_Vis/plot_10.png)
-![](../5000_Vis/plot_10_2.png)
+![Plot 8: Top 10 Features in the clusters and their Sentiment](5000_Vis/plot_10.png)
+![](5000_Vis/plot_10_2.png)
 
 The words when the headers are labelled as Pro-Palestinian are verbs and have almost no polarity. On the other hand, when the headers are labelled as Pro-Israeli there are more sentimental values and nouns are more mentioned in the headers.
 
-![Plot 11: Top 10 Features in the clusters and their Biases](../5000_Vis/plot_11.png)
-![](../5000_Vis/plot_11_2.png)
+![Plot 11: Top 10 Features in the clusters and their Biases](5000_Vis/plot_11.png)
+![](5000_Vis/plot_11_2.png)
 
 The difference of biases in the two categories can be seen, for words associated with Pro-Israeli headers the bias is always high and above 0.7, while for Pro-Palestinian categories it differs. 
 
@@ -108,4 +111,7 @@ The recommendation calls for delivering news in a consistent unbiased manner, wh
 
    In conclusion, the analysis in this paper demonstrates that the New York Times, to some degree, manipulates its readers by associating certain nouns with negative or positive news about Israel. This issue can have a detrimental effect on people seeking to educate themselves on current events, as the biases present in certain headlines may influence an individual's perspective on a particular subject. Ultimately, this paper emphasizes the importance of having an unbiased title, allowing the reader to form their own opinions about a given topic without undue influence.
 
-  
+## References
+
+::: {#refs}
+:::
